@@ -3,7 +3,7 @@ import { create } from 'zustand';
 import { users } from '~/shared/users';
 
 const AUTH_KEY = 'authData';
-const AUTH_DURATION = 60 * 60 * 1000; // 1 час
+const AUTH_DURATION = 10 * 60 * 1000; // 10 минут
 
 type User = (typeof users)[number];
 
